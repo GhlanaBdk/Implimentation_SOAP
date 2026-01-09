@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test SOAP avec JavaScript</title>
+    <style>
+        /* Style de base pour la page */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f7fc; /* Couleur de fond douce */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #333;
+        }
+
+        /* Conteneur principal */
+        .container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin: 15px 0;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 12px 20px;
+            background-color: #007bff;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #0056b3; /* Changement de couleur au survol */
+        }
+
+        .alert {
+            padding: 15px;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 5px;
+            margin-top: 20px;
+            display: none; /* Masqué au départ */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Test SOAP avec JavaScript</h1>
+        
+        <!-- Champ de saisie pour que l'utilisateur entre son nom -->
+        <input type="text" id="nameInput" placeholder="Entrez votre nom" />
+        
+        <!-- Bouton pour envoyer la requête SOAP -->
+        <button onclick="sendSOAPRequest()">Envoyer la requête SOAP</button>
+        
+        <!-- Alerte pour afficher la réponse -->
+        <div id="responseAlert" class="alert"></div>
+    </div>
+
+    <script src="client.js"></script> <!-- Lien vers le fichier JavaScript -->
+</body>
+</html>
